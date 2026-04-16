@@ -1,0 +1,1999 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ali Asghar Rezaiee Portfolio</title>
+        <link rel="stylesheet" href="src/output.css" />
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+            body {
+                font-family: /* "Inter", */ sans-serif;
+            }
+            @keyframes fillScore100 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 100%;
+                }
+            }
+           #h:hover #t {
+                animation: fillScore100 1.5s ease;
+            }
+            @keyframes fillScore90 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 90%;
+                }
+            }
+           #j:hover #v {
+                animation: fillScore90 1.5s ease;
+            }
+            @keyframes fillScore100 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 100%;
+                }
+            }
+           #r:hover #e {
+                animation: fillScore100 1.5s ease;
+            }
+            @keyframes fillScore100 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 100%;
+                }
+            }
+           #n:hover #o {
+                animation: fillScore100 1.5s ease;
+            }
+            @keyframes fillScore100 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 100%;
+                }
+            }
+           #ta:hover #i {
+                animation: fillScore100 1.5s ease;
+            }
+            @keyframes fillScore75 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 75%;
+                }
+            }
+           #d:hover #a {
+                animation: fillScore75 1.5s ease;
+            }
+            @keyframes fillScore100 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 100%;
+                }
+            }
+           #u:hover #x {
+                animation: fillScore100 1.5s ease;
+            }
+            @keyframes fillScore80 {
+                0% {
+                    width: 0px;
+                }
+                100% {
+                    width: 80%;
+                }
+            }
+           #g:hover #de {
+                animation: fillScore80 1.5s ease;
+            }
+
+
+
+            @keyframes quake {
+                0%, 25%, 50%, 75%, 100%{
+                    transform: translateX(0px);
+                }
+                12%{
+                    transform: translateX(-1px);
+                }
+                37%{
+                    transform: translateX(1px);
+                }
+                62%{
+                    transform: translateX(-1px);
+
+                }
+                87%{
+                    transform: translateX(1px);
+
+                }
+
+
+            }
+
+            #h:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #j:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #ta:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #r:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #n:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #d:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #u:hover svg{
+                animation: quake 0.4s ease;
+            }
+            #g:hover svg{
+                animation: quake 0.4s ease;
+            }
+
+        </style>
+    </head>
+    <body class="dark:bg-gray-900 text-black dark:text-white transition-colors duration-400">
+
+        <!-- header section -->
+        <header class="sticky top-0 z-30">
+            <nav
+                class="bg-gray-50/50 dark:bg-gray-900/50 shadow-sm shadow-gray-200/80 dark:shadow-gray-600/80 dark:shadow-sm backdrop-blur-xl flex justify-between items-center px-8 md:px-20 xl:px-44 py-5"
+            >
+                <div class="hidden sm:block z-40">
+                    <div
+                        class="flex items-center text-gray-700 dark:text-gray-300 gap-8"
+                    >
+                        <a
+                            href="#about"
+                            class="hover:text-blue-700 dark:hover:text-blue-50 hover:-translate-y-0.5 transition-transform duration-300 cursor-pointer"
+                            >About</a
+                        >
+                        <a
+                            href="#skills"
+                            class="hover:text-blue-700 dark:hover:text-blue-50 hover:-translate-y-0.5 transition-transform duration-300 cursor-pointer"
+                            >Skills</a
+                        >
+                        <a
+                            href="#projects"
+                            class="hover:text-blue-700 dark:hover:text-blue-50 hover:-translate-y-0.5 transition-transform duration-300 cursor-pointer"
+                            >Projects</a
+                        >
+                        <a
+                            href="#resume"
+                            class="hover:text-blue-700 dark:hover:text-blue-50 hover:-translate-y-0.5 transition-transform duration-300 cursor-pointer"
+                            >Resume</a
+                        >
+                        <a
+                            href="#contact"
+                            class="hover:text-blue-700 dark:hover:text-blue-50 hover:-translate-y-0.5 transition-transform duration-300 cursor-pointer"
+                            >Contact</a
+                        >
+                    </div>
+                </div>
+                <div id="bars-btn" class="sm:hidden z-50">
+                    <div
+                        class="p-2 rounded-full border-3 border-gray-300 dark:border-gray-700 bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors duration-400 flex items-center justify-center hover:-translate-y-0.5 transition-transform duration-300"
+                    >
+                        <svg
+                            class="w-6 h-6 text-gray-600 dark:text-indigo-500"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"
+                            ></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center gap-4 relative">
+
+
+                    <button
+                        id="theme-btn-desktop"
+                        class="p-2 rounded-full border-3 border-gray-300 dark:border-gray-700 bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors duration-400 flex items-center justify-center hover:-translate-y-0.5 transition-transform duration-300"
+                    >
+                        <svg
+                            id="moon-icon"
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke-width="1.5"
+                            stroke="currentColor"
+                            class="size-6"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
+                            />
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+            <div
+                id="nav-links-div-mobile"
+                class="backdrop-blur-lg hidden sm:hidden absolute w-full"
+            >
+                <a
+                    href="#about"
+                    class="text-gray-600 hover:bg-gray-500/5 dark:hover:bg-indigo-600/5 dark:text-gray-300 hover:text-indigo-500 hover:font-semibold hover:-translate-y-0.5 transition-all duration-300 py-3 flex items-center pl-9 text-[17px] backdrop-blur-xl"
+                    >About</a
+                ><a
+                    href="#skills"
+                    class="text-gray-600 hover:bg-gray-500/5 dark:hover:bg-indigo-600/5 dark:text-gray-300 hover:text-indigo-500 hover:font-semibold hover:-translate-y-0.5 transition-all duration-300 py-3 flex items-center pl-9 text-[17px] backdrop-blur-xl"
+                    >Skills</a
+                ><a
+                    href="#projects"
+                    class="text-gray-600 hover:bg-gray-500/5 dark:hover:bg-indigo-600/5 dark:text-gray-300 hover:text-indigo-500 hover:font-semibold hover:-translate-y-0.5 transition-all duration-300 py-3 flex items-center pl-9 text-[17px] backdrop-blur-xl"
+                    >Projects</a
+                ><a
+                    href="#resume"
+                    class="text-gray-600 hover:bg-gray-500/5 dark:hover:bg-indigo-600/5 dark:text-gray-300 hover:text-indigo-500 hover:font-semibold hover:-translate-y-0.5 transition-all duration-300 py-3 flex items-center pl-9 text-[17px] backdrop-blur-xl"
+                    >Resume</a
+                ><a
+                    href="#contact"
+                    class="text-gray-600 hover:bg-gray-500/5 dark:hover:bg-indigo-600/5 dark:text-gray-300 hover:text-indigo-500 hover:font-semibold hover:-translate-y-0.5 transition-all duration-300 py-3 flex items-center pl-9 text-[17px] backdrop-blur-xl"
+                    >Contact</a
+                >
+            </div>
+        </header>
+
+        <!-- hero section -->
+        <section
+            class="bg-gray-50 dark:bg-gray-900 flex flex-col sm:flex-row sm:justify-around sm:pr-12 md:pr-16 xl:pr-32 transition-colors duration-300"
+        >
+            <div class="px-8 md:px-16 xl:px-44 max-w-[900px] py-20">
+                <p class="text-lg font-semibold text-indigo-500">Hello I'm</p>
+                <h1
+                    class="text-5xl md:text-6xl  xl:text-7xl mt-1 text-gray-800 dark:text-white font-semibold tracking-tight"
+                >
+                    Ali Asghar Rezaiee
+                </h1>
+                <h4
+                    class="text-xl text-gray-600 dark:text-gray-400 max-w-md mt-6 mb-12"
+                >
+                    Full-stack Developer & UI/UX Designer crafting beautiful
+                    digital experiences with modern technologies.
+                </h4>
+
+                <a
+                    href="#projects"
+                    class="px-6 py-3 mr-4 mb-4 shadow-lg hover:shadow-lg hover:shadow-indigo-400/40 hover:bg-indigo-600 hover:scale-105 transition-all text-white bg-indigo-500 font-semibold rounded-full inline-block"
+                >
+                    View My Work
+                </a>
+                <a
+                    href="#contact"
+                    class="px-7 py-3 text-gray-900 dark:text-white font-semibold border-2 border-gray-300 rounded-full hover:text-indigo-600 hover:border-indigo-400 hover:dark:border-indigo-400 hover:dark:text-indigo-300 transition-colors duration-200 inline-block"
+                >
+                    Get In Touch
+                </a>
+
+            </div>
+            <div class="flex flex-col items-center justify-center z-auto mb-20 sm:mb-0">
+                <div
+                    class="blur-2xl size-77 z-10 bg-linear-to-br from-indigo-500 to-red-400 animate-pulse rounded-full flex justify-center items-center"
+                ></div>
+
+                <img src="647.jpg"  alt="profile photo" class="absolute size-80 z-20 rounded-full border-4 object-cover  border-gray-100 dark:border-none">
+                <div id="about"></div>
+            </div>
+        </section>
+
+        <!-- about section -->
+        <section  class="py-20 bg-white dark:bg-gray-800 transition-colors duration-300">
+            <h1
+                class="text-3xl md:text-4xl text-gray-900 dark:text-white text-center font-semibold mb-12"
+            >
+                About Me
+            </h1>
+            <div
+                class="flex flex-col sm:flex-row justify-between px-8 md:px-16 xl:px-48"
+            >
+                <div class="max- space-y-6 sm:w-[48%]">
+                    <p class="text-gray-600 dark:text-gray-400 text-[17px]">
+                        I'm a passionate developer with over 1 years of
+                        experience building web applications that make a
+                        difference. I specialize in creating responsive,
+                        user-friendly interfaces with clean, maintainable code.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 text-[17px]">
+                        When I'm not coding, you'll find me exploring new design
+                        trends, contributing to open-source projects, or sharing
+                        knowledge with the developer community.
+                    </p>
+                    <div class="flex gap-3 text-gray-400 mb-12 sm:mb-0 ">
+                        <a href="javascript:;" class="hover:text-blue-500 dark:hover:text-blue-400 hover:-translate-y-0.5 transition-all duration-200   ">
+                            <svg
+                                class="w-6 h-6"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                                />
+                            </svg>
+                        </a>
+                        <a href="javascript:;" class="hover:text-blue-500 dark:hover:text-blue-400 hover:-translate-y-0.5 transition-all duration-200 ">
+                            <svg
+                                class="w-6 h-6"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                                />
+                            </svg>
+                        </a>
+                        <a href="javascript:;" class="hover:text-blue-500 dark:hover:text-blue-400 hover:-translate-y-0.5 transition-all duration-200 ">
+                            <svg
+                                class="w-6 h-6"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+                <div class="sm:w-[45%] grid grid-cols-2 gap-6">
+                    <div
+                        class="bg-gray-50 dark:bg-gray-700 rounded-2xl px-[auto] flex flex-col gap-2 py-6 items-center justify-center hover:scale-103 transition-transform"
+                    >
+                        <h2 id="xp-div"
+                            class="text-2xl md:text-3xl text-indigo-500 font-bold"
+                        >
+                            1+
+                        </h2>
+                        <p
+                            class="text-gray-600 dark:text-gray-400 text-[15px] text-center"
+                        >
+                            Years Experience
+                        </p>
+                    </div>
+                    <div
+                        class="bg-gray-50 dark:bg-gray-700 rounded-2xl px-[auto] flex flex-col gap-2 py-6 items-center justify-center hover:scale-103 transition-transform"
+                    >
+                        <h2
+                            id="projects-div"
+                            class="text-2xl md:text-3xl text-indigo-500 font-bold"
+                        >
+                            50+
+                        </h2>
+                        <p
+                            class="text-gray-600 dark:text-gray-400 text-[15px] text-center"
+                        >
+                            Projects Completed
+                        </p>
+                    </div>
+                    <div
+                        class="bg-gray-50 dark:bg-gray-700 rounded-2xl px-[auto] flex flex-col gap-2 py-6 items-center justify-center hover:scale-103 transition-transform"
+                    >
+                        <h2
+                            id="clients-div"
+                            class="text-2xl md:text-3xl text-indigo-500 font-bold"
+                        >
+                            X+
+                        </h2>
+                        <p
+                            class="text-gray-600 dark:text-gray-400 text-[15px] text-center"
+                        >
+                            Happy Clients
+                        </p>
+                    </div>
+                    <div
+                        class="bg-gray-50 dark:bg-gray-700 rounded-2xl px-[auto] flex flex-col gap-2 py-6 items-center justify-center hover:scale-103 transition-transform"
+                    >
+                        <h2
+                            id="commitment-div"
+                            class="text-2xl md:text-3xl text-indigo-500 font-bold"
+                        >
+                            100%
+                        </h2>
+                        <p
+                            class="text-gray-600 dark:text-gray-400 text-[15px] text-center"
+                        >
+                            Commitment
+                        </p>
+                    </div>
+                    <span id="skills"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- skills section -->
+        <section  class="bg-gray-50 dark:bg-gray-900 py-20 transition-colors duration-300 ">
+            <h1
+                class="text-3xl md:text-4xl text-gray-900 dark:text-white text-center font-semibold mb-4"
+            >
+                Skills & Technologies
+            </h1>
+            <p
+                class="text-gray-600  dark:text-gray-400 text-[17px] text-center mb-10  px-3
+                "
+            >
+                Technologies I work with to bring ideas to life
+            </p>
+            <div
+                class="px-8 md:px-16 xl:px-48 grid grid-cols-2  md:grid-cols-3 gap-6 "
+            >
+                <div
+                    id="h"
+                    class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                >
+                    <div
+                        class="mb-4 p-3 h-12 w-12 group-hover:scale-110 flex justify-center transition-transform duration-300 bg-orange-100 dark:bg-orange-900 rounded-lg"
+                    >
+                        <svg
+                            class="w-6 h-6 text-orange-600"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                            ></path>
+                        </svg>
+                    </div>
+                    <h2  class="mb-2 font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                        <span>HTML</span>
+                        <span id="html-score" class="text-orange-500 text-[15.5px] font-semibold  hidden">0%</span>
+                    </h2>
+                    <div class="h-2 rounded-full bg-gray-100">
+                        <div
+                            id="t"
+                            class="bg-orange-500 h-2 w-full rounded-full  "
+                        ></div>
+                    </div>
+                </div>
+                <div
+                    id="n"
+                    class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                >
+                    <div
+                        class="mb-4 p-3 size-12 group-hover:scale-110 transition-transform duration-300 bg-green-100 dark:bg-green-900 rounded-lg"
+                    >
+                    <svg
+                    class="w-6 h-6 text-green-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                    ></path>
+                </svg>
+                    </div>
+                    <h2 class="mb-2 font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                        <span>CSS</span>
+                        <span id="java-score" class="text-green-500 text-[15.5px] font-semibold  hidden">0%</span>
+                    </h2>
+                    <div class="h-2 rounded-full bg-gray-100">
+                        <div
+                            id="o"
+                            class="bg-green-500 h-2 rounded-full"
+                                style="width: 100%"
+                        ></div>
+                    </div>
+                </div>
+                <div
+                    id="j"
+                    class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                >
+                    <div
+                        class="mb-4 p-3 size-12 group-hover:scale-110 transition-transform duration-300 bg-yellow-100 dark:bg-yellow-900 rounded-lg"
+                    >
+                        <svg
+                            class="w-6 h-6 text-yellow-600"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <h2 class="mb-2  font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                        <span>JavaScript</span>
+                        <span id="js-score" class="text-yellow-500 text-[15.5px] font-semibold  hidden">0%</span>
+                    </h2>
+                    <div class="h-2 rounded-full bg-gray-100">
+                        <div
+                            id="v"
+                            class="bg-yellow-500 h-2 rounded-full"
+                            style="width: 90%"
+                            ></div>
+                        </div>
+                </div>
+                <div
+                        id="ta"
+                        class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                    >
+                        <div
+                            class="mb-4 p-3 size-12 group-hover:scale-110 transition-transform duration-300 bg-cyan-100 dark:bg-cyan-900 rounded-lg"
+                        >
+                        <svg
+                        class="w-6 h-6 text-cyan-600"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"
+                        ></path>
+                    </svg>
+                        </div>
+                        <h2 class="mb-2 font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                            <span>Tailwind CSS</span>
+                            <span id="tailwind-score" class="text-cyan-500 text-[15.5px] font-semibold  hidden">0%</span>
+                        </h2>
+                        <div class="h-2 rounded-full bg-gray-100">
+                            <div
+                                id="i"
+                                class="bg-cyan-500 h-2 w-full rounded-full"
+                            ></div>
+                        </div>
+                </div>
+                <div
+                    id="r"
+                    class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                >
+                    <div
+                        class="mb-4 p-3 size-12 group-hover:scale-110 transition-transform duration-300 bg-blue-100 dark:bg-blue-900 rounded-lg"
+                    >
+                    <svg
+                    class="w-6 h-6 text-blue-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"
+                    ></path>
+                </svg>
+                    </div>
+                    <h2 class="mb-2 font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                        <span>ICDL</span>
+                        <span id="icdl-score" class="text-blue-500 text-[15.5px] font-semibold  hidden">0%</span>
+                    </h2>
+                    <div class="h-2 rounded-full bg-gray-100">
+                        <div
+                            id="e"
+                            class="bg-blue-500 h-2 rounded-full"
+                                style="width: 100%"
+                        ></div>
+                    </div>
+                </div>
+                <div
+                    id="u"
+                    class="grid group grid-cols-1 p-6 bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 rounded-2xl"
+                >
+                    <div
+                        class="mb-4 p-3  size-12 group-hover:scale-110 transition-transform duration-300 bg-red-100 dark:bg-red-900 rounded-lg"
+                    >
+                    <svg
+                    class="w-6 h-6 text-red-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"
+                    ></path>
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"
+                    ></path>
+                </svg>
+                    </div>
+                    <h2 class="mb-2 font-semibold text-gray-900 dark:text-gray-200 flex justify-between">
+                        <span>PhotoShop</span>
+                        <span id="photo-score" class="text-red-500 text-[15.5px] font-semibold  hidden">0%</span>
+                    </h2>
+                    <div class="h-2 rounded-full bg-gray-100">
+                        <div
+                            id="x"
+                            class="bg-red-500 h-2 rounded-full"
+                                style="width: 100%"
+                        ></div>
+                    </div>
+                </div>
+
+                <span id="projects"></span>
+        </section>
+
+        <!-- projects section -->
+        <section class="py-20 px-8 md:px-16 xl:px-48 bg-white dark:bg-gray-800 transition-colors duration-300">
+            <h1 class="text-3xl md:text-4xl text-gray-900 dark:text-white text-center font-semibold mb-4">Featured Projects</h1>
+            <p class="text-gray-600  dark:text-gray-400 text-[17px] text-center mb-10">A selection of my recent work</p>
+            <div class="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 gap-8 ">
+
+                <!-- project card 1 -->
+                <div class="bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48 w-full bg-gray-900/20  items-center justify-center gap-4">
+                            <a href="checklist/index.html"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="checklist/index.html" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/checklist.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3 ">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400"><a href="checklist/index.html">To-Do App</a></h2>
+                        <p class="my-2  text-gray-700 dark:text-gray-400">A javascript based to-do web application that enables users manage their time and activities easily.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 2 -->
+                <div class="bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48 w-full bg-gray-900/20  items-center justify-center gap-4">
+                            <a href="javascript:void(0)"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/vector.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400">Modern Website</h2>
+                        <p class="my-2 text-gray-700 dark:text-gray-400">This is a simple website to introduce an educational center, fully responsive and user friendly.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 3 -->
+                <div class=" bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48 w-full bg-gray-900/20  items-center justify-center gap-4">
+                            <a href="portfolio/index.html"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="portfolio/index.html" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/portfolio.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300 ">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400"><a href="portfolio/index.html">Personal Portfolio</a></h2>
+                        <p class="my-2 text-gray-700 dark:text-gray-400">A modern personal portfolio with smooth functionality and a great UI/UX. Well designed with dark/light themes.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 4 -->
+                <div   class="hidden-projects hidden   bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48 w-full bg-gray-900/20  items-center justify-center gap-4">
+                            <a href="culculater/index.html"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="culculater/index.html" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/calculator.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400"><a href="culculater/index.html">Calculator</a></h2>
+                        <p class="my-2 text-gray-700 dark:text-gray-400">A calculator with ability to perform mathematical simple operations. Shows the entire operaation inserted.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">Tailwind CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- projec card 5 -->
+                <div class="hidden-projects hidden bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48 w-full bg-gray-900/20  items-center justify-center gap-4">
+                            <a href="Ali's CV apdated/index.html"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="Ali's CV apdated/index.html" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/cv.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400"><a href="Ali's CV apdated/index.html">CV </a></h2>
+                        <p class="my-2 text-gray-700 dark:text-gray-400">A complete CV that provides full qualifications and has the links to email references and show certificates.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">Tailwind CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 6 -->
+                <div class="hidden-projects hidden bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-lg hover:-translate-y-[5px] transition-transform duration-300 hover:shadow-gray-300  dark:hover:shadow-gray-900 transition-colors overflow-hidden relative group">
+                    <div class="h-48 overflow-hidden">
+                        <div class=" absolute hidden  group-hover:flex group-hover:z-40 transition-all duration-1000  h-48  w-full bg-gray-900/20   items-center justify-center gap-4">
+                            <a href="Login new/index.html"  class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="Login new/index.html" class="size-10 rounded-full flex justify-center items-center text-gray-700 hover:text-white bg-white hover:bg-indigo-400">
+                                <svg
+                                    class="w-5 h-5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <img src="images/login.png" alt="project image " class="group-hover:scale-105 group-hover:z-auto transition-transform duration-300">
+                    </div>
+                    <div class="p-5 grid grid-cols-1 gap-3">
+                        <h2 class="dark:text-gray-100 text-xl font-semibold group-hover:text-indigo-500 dark:group-hover:text-indigo-400"><a href="Login new/index.html">Login Form</a></h2>
+                        <p class="my-2 text-gray-700 dark:text-gray-400">A dark themed login form designed greatly with smooth transitions and animations. Great choice for dark themed websites.</p>
+                        <div class="flex gap-2">
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50  rounded-full bg-indigo-100/70">HTML</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">CSS</div>
+                            <div class="text-[13px] px-4 py-1 text-indigo-700 dark:text-indigo-300 dark:bg-gray-600/50 rounded-full bg-indigo-100/70">JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-span-1 md:col-span-2 lg:col-span-3">
+                <button id="filter-projects-btn"
+                    class="px-6 py-3 m-2 shadow-lg hover:shadow-lg hover:shadow-indigo-400/40 hover:bg-indigo-600 hover:scale-105 transition-all text-white bg-indigo-500 font-semibold rounded-full block mx-auto"
+                    >More Projects
+                </button>
+                <div id="resume" ></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- resume section -->
+        <section  class="py-20 px-8 md:px-16 xl:px-48 bg-gray-50 dark:bg-gray-900">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                    Education
+                </h2>
+
+                <div class="space-y-8 ">
+                    <!-- Experience -->
+                     <div
+                        class="bg-white  dark:bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700"
+                    >
+                        <h3
+                            class="text-2xl font-bold mb-6 flex items-center gap-3"
+                        >
+                            <span
+                                class="w-10 h-10 bg-indigo-500/10 rounded-lg flex items-center justify-center"
+                            >
+                                <svg
+                                    class="w-5 h-5 text-indigo-500"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                                    ></path>
+                                </svg>
+                            </span>
+                            Education
+                        </h3>
+
+                        <div class="space-y-6">
+                            <div class="border-l-2 border-indigo-500 pl-6 relative">
+                                <div
+                                    class="absolute w-3 h-3  bg-indigo-500 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    Bachelor of Science in Computer Networking
+                                </h4>
+                                <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">Institute Kasirul-Reshtawi</p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    2026 - Present
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Specialized in Computer Networking with focus on Network Security and System Administration.
+                                </p>
+                            </div>
+
+                            <div
+                                class=" border-l-2 border-gray-300 dark:border-gray-600 pl-6 relative"
+                            >
+                                <div
+                                    class="absolute w-3 h-3 bg-gray-300 dark:bg-gray-600 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    Tailwind CSS course
+                                </h4>
+                                <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">
+                                    University of Central Asia
+                                </p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    2026 - 2026
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Developed responsive websites and well designed interfaces using Tailwind CSS.
+                                </p>
+                            </div>
+                            <div
+                            class=" hidden-edu hidden border-l-2 border-gray-300 dark:border-gray-600 pl-6 relative"
+                        >
+                            <div
+                                class="absolute w-3 h-3 bg-gray-300 dark:bg-gray-600 rounded-full -left-[7px] top-1"
+                            ></div>
+                            <h4 class="font-bold text-lg">
+                                JavaScript course
+                            </h4>
+                            <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">
+                                University of Central Asia
+                            </p>
+                            <p
+                                class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                            >
+                                May - 13 - 2025
+                            </p>
+                            <p class="text-gray-600 dark:text-gray-400">
+                                Built interactive and animated web applications with easy to maintain code. I implemented dynamic web pages using modern JavaScript frameworks.
+                            </p>
+                        </div>
+
+                            <div
+                                class="hidden-edu hidden border-l-2 border-gray-300 dark:border-gray-600 pl-6 relative"
+                            >
+                                <div
+                                    class="absolute w-3 h-3 bg-gray-300 dark:bg-gray-600 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    HTML/CSS course
+                                </h4>
+                                <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">University of Central Asia</p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    March - 4 - 2025
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Built responsive websites implementing well designed layouts.
+                                </p>
+                            </div>
+                            <div
+                                class="hidden-edu hidden border-l-2 border-gray-300 dark:border-gray-600 pl-6 relative"
+                            >
+                                <div
+                                    class="absolute w-3 h-3 bg-gray-300 dark:bg-gray-600 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    English Language course
+                                </h4>
+                                <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">University of Central Asia</p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    2023 - 2024
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Completed English Language course ending up with advance level. Graduated with honors.
+                                </p>
+                            </div>
+                            <div
+                                class="hidden-edu hidden border-l-2 border-gray-300 dark:border-gray-600 pl-6 relative"
+                            >
+                                <div
+                                    class="absolute w-3 h-3 bg-gray-300 dark:bg-gray-600 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    ICDL course
+                                </h4>
+                                <p class="text-indi text-indigo-500 dark:text-indigo-400 font-medium">University of Central Asia</p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    2023 - 2023
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Completed ICDL course as a top learner.
+                                </p>
+                            </div>
+                            <button id="filter-education-btn"
+                    class="px-6 py-3 m-2 shadow-lg hover:shadow-lg hover:shadow-indigo-400/40 hover:bg-indigo-600 hover:scale-105 transition-all text-white bg-indigo-500 font-semibold rounded-full block mx-auto"
+                    >More Details </button>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <!-- <div
+                        class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700"
+                    >
+                        <h3
+                            class="text-2xl font-bold mb-6 flex items-center gap-3"
+                        >
+                            <span
+                                class="w-10 h-10 bg-pink-500/10 rounded-lg flex items-center justify-center"
+                            >
+                                <svg
+                                    class="w-5 h-5 text-pink-500"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M12 14l9-5-9-5-9 5 9 5z"
+                                    ></path>
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                                    ></path>
+                                </svg>
+                            </span>
+                            Education
+                        </h3>
+
+                        <div class="space-y-6">
+                            <div class="border-l-2 border-pink-500 pl-6 relative">
+                                <div
+                                    class="absolute w-3 h-3 bg-pink-500 border-pink-500 rounded-full -left-[7px] top-1"
+                                ></div>
+                                <h4 class="font-bold text-lg">
+                                    Bachelor of Software Engineering in Computer Science
+                                </h4>
+                                <p class="text-pink-500 border-pink-500 dark:text-pink-400 font-medium">
+                                    Kabul University
+                                </p>
+                                <p
+                                    class="text-sm text-gray-500 dark:text-gray-400 mb-2"
+                                >
+                                    2025 - currently
+                                </p>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Specialized in Software Engineering with
+                                    minor in Human-Computer Interaction and Digital Logic.
+
+                                </p>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="text-center">
+                        <a
+                            href="Ali-Asghar-Rezaiee-CV/Ali CV English .pdf"
+                            download="Ali Asghar Rezaiee Resume.pdf"
+                            class="inline-flex items-center gap-2 px-8 py-3  bg-indigo-500 text-white rounded-full font-semibold hover:bg-indigo-600 transform hover:scale-105 transition-all shadow-lg hover:shadow-indi text-indigo-500/50"
+                        >
+                            <svg
+                                class="w-5 h-5"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                ></path>
+                            </svg>
+                            Download Full Resume
+                        </a>
+                        <div id="contact"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- contact section -->
+        <section class="py-20 px-8 md:px-16 xl:px-48 bg-white dark:bg-gray-800 transition-colors duration-300">
+            <h1 class="text-3xl md:text-4xl text-gray-900 dark:text-white text-center font-semibold mb-4">Get In Touch</h1>
+            <p class="text-gray-600  dark:text-gray-400 text-[17px] text-center mb-10">Have a project in mind? Let's work together to create something amazing.</p>
+            <div class=" max-w-4xl p-0 sm:p-6 mx-auto flex flex-col sm:flex-row gap-8 sm:justify-between">
+
+                <div class="w-full sm:w-[45%] ">
+                    <div class="flex gap-4 items-center">
+                        <a href="mailto:alirezaiee2024@gmail.com"
+                            class="group bg-indigo-500/10 size-12 flex justify-center items-center rounded-xl ">
+                            <svg
+                                    class="w-6 h-6 text-indigo-500 group-hover:-translate-y-0.5 transition-transform duration-200"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                >
+                                    <path
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                                    ></path>
+                                </svg>
+                        </a>
+                        <div class="flex flex-col gap-0.5">
+                            <h2 class="font-semibold">Email</h2>
+                            <p class="text-gray-600 dark:text-gray-400 text-[17px] ">ali...@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-center mt-6 ">
+                        <a href="https://wa.me/93748641615?text=سلام،%20من%20از%20طریق%20پورتفولیوی%20شما%20اومدم "
+                            class="group bg-indigo-500/10 size-12 flex justify-center items-center rounded-xl ">
+                               <svg
+                                class="w-6 h-6 text-indigo-500 group-hover:-translate-y-0.5 transition-transform duration-200"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                    >
+                                        <path
+                                            stroke-width="2"
+                                            d="M19.077,4.928C17.191,3.041,14.683,2.001,12.011,2c-5.506,0-9.987,4.479-9.989,9.985 c-0.001,1.76,0.459,3.478,1.333,4.992L2,22l5.233-1.237c1.459,0.796,3.101,1.215,4.773,1.216h0.004 c5.505,0,9.986-4.48,9.989-9.985C22.001,9.325,20.963,6.816,19.077,4.928z M16.898,15.554c-0.208,0.583-1.227,1.145-1.685,1.186 c-0.458,0.042-0.887,0.207-2.995-0.624c-2.537-1-4.139-3.601-4.263-3.767c-0.125-0.167-1.019-1.353-1.019-2.581 S7.581,7.936,7.81,7.687c0.229-0.25,0.499-0.312,0.666-0.312c0.166,0,0.333,0,0.478,0.006c0.178,0.007,0.375,0.016,0.562,0.431 c0.222,0.494,0.707,1.728,0.769,1.853s0.104,0.271,0.021,0.437s-0.125,0.27-0.249,0.416c-0.125,0.146-0.262,0.325-0.374,0.437 c-0.125,0.124-0.255,0.26-0.11,0.509c0.146,0.25,0.646,1.067,1.388,1.728c0.954,0.85,1.757,1.113,2.007,1.239 c0.25,0.125,0.395,0.104,0.541-0.063c0.146-0.166,0.624-0.728,0.79-0.978s0.333-0.208,0.562-0.125s1.456,0.687,1.705,0.812 c0.25,0.125,0.416,0.187,0.478,0.291C17.106,14.471,17.106,14.971,16.898,15.554z"/>
+                                </svg>
+                        </a>
+                        <div class=" flex flex-col gap-0.5">
+                            <h2 class="font-semibold">WhatsApp</h2>
+                            <p class="text-gray-600 dark:text-gray-400 text-[17px]">+93 748 641 615</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-center mt-6 mb-12">
+                        <a
+                            href="tel:93748641615"
+                            class="group bg-indigo-500/10 size-12 flex justify-center items-center rounded-xl ">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="w-6 h-6 text-indigo-500 group-hover:-translate-y-0.5 transition-transform duration-200"
+                                fill="currentColor"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                    <path
+                                        stroke-width="0"
+                                        d="M15.045,0c-.027-.001-6.063-.001-6.09,0-2.736,.024-4.955,2.258-4.955,4.999v14c0,2.757,2.243,5,5,5h6c2.757,0,5-2.243,5-5V5C20,2.258,17.781,.025,15.045,0Zm2.955,18.999c0,1.654-1.346,3-3,3h-6c-1.654,0-3-1.346-3-3V5c0-1.453,1.038-2.667,2.411-2.942l.694,1.389c.169,.339,.516,.553,.895,.553h4c.379,0,.725-.214,.895-.553l.694-1.389c1.373,.274,2.411,1.489,2.411,2.942v14Zm-5,1h-2c-.552,0-1-.448-1-1h0c0-.552,.448-1,1-1h2c.552,0,1,.448,1,1h0c0,.552-.448,1-1,1Z"/>
+                            </svg>
+
+                        </a>
+                        <div class=" flex flex-col gap-0.5">
+                            <h2 class="font-semibold">Phone</h2>
+                            <p class="text-gray-600 dark:text-gray-400 text-[17px]">+93 748 641 615</p>
+                        </div>
+                    </div>
+                    <div class="mb-8">
+                        <h2 class="font-semibold mb-4">Follow Me</h2>
+                        <div class="flex gap-4">
+                            <a href="javascript:;"
+                            class="group hover:-translate-y-1 transition-transform duration-200 size-10 bg-gray-100 dark:bg-gray-700 rounded-full flex justify-center items-center">
+                                <svg
+                                        class="w-5 h-5 group-hover:text-indigo-500"
+                                        fill="currentColor"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                                        />
+                                    </svg>
+                            </a>
+                            <a href="javascript:;"
+                            class="group hover:-translate-y-1 transition-transform duration-200 size-10 bg-gray-100 dark:bg-gray-700 rounded-full flex justify-center items-center">
+                                <svg
+                                        class="w-5 h-5 group-hover:text-indigo-500"
+                                        fill="currentColor"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                                        />
+                                    </svg>
+                            </a>
+                            <a href="javascript:;"
+                            class=" group hover:-translate-y-1 transition-transform duration-200 size-10 bg-gray-100 dark:bg-gray-700 rounded-full flex justify-center items-center">
+                                <svg
+                                        class="w-5 h-5 group-hover:text-indigo-500"
+                                        fill="currentColor"
+                                        viewBox="0 0 24 24"
+                                    >
+                                        <path
+                                            d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                                        />
+                                    </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full sm:w-[48%] ">
+                    <form action="">
+                        <label for="username" class="block text-sm font-medium mb-2">Name</label>
+                        <input type="text" placeholder="Your name" id="username" class=" w-full mb-4 px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition-all placeholder:text-gray-500/50 dark:placeholder:text-gray-400/80 ">
+
+                        <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                        <input type="email" placeholder="your@email.com" id="email" class="w-full mb-4 px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition-all  focus:invalid:ring-red-200 focus:invalid:border-red-400 focus:invalid:dark:ring-red-400/60 focus:invalid:dark:border-red-400 placeholder:text-gray-500/50 dark:placeholder:text-gray-400/80">
+
+                        <label for="message" class="block text-sm font-medium mb-2">Message</label>
+
+                        <textarea rows="4" placeholder="Your message..." id="message" class="w-full mb-4 px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition-all resize-none placeholder:text-gray-500/50 dark:placeholder:text-gray-400/80"></textarea>
+                        <button type="submit" class="w-full py-3 bg-indigo-500 text-white rounded-lg font-semibold hover:bg-indigo-600 transform hover:scale-[1.02] transition-all shadow-lg hover:shadow-indigo-500/50">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- footer section -->
+        <footer class=" bg-gray-900 text-gray-400 text-center py-8 px-1">
+            &copy; 2026 Ali Asghar Rezaiee. All rights reserved.
+        </footer>
+
+        <script>
+
+            // toggle theme
+            const themeBtn =
+                document.getElementById("theme-btn-desktop");
+            const html = document.documentElement;
+            const sun = `<svg
+                            id="sun-icon"
+                            class="size-6  text-yellow-400"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                            ></path>
+                        </svg>`;
+            const moon = `<svg
+                            id="moon-icon"
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke-width="2"
+                            stroke="currentColor"
+                            class="size-6 text-gray-600"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
+                            />
+                        </svg>`;
+            function changeIcon() {
+                if (html.classList.contains("dark")) {
+                    themeBtn.innerHTML = sun;
+                } else {
+                    themeBtn.innerHTML = moon;
+                }
+            }
+
+            let savedTheme = localStorage.getItem("theme");
+            if (savedTheme === "dark") {
+                html.classList.remove("dark");
+                themeBtn.innerHTML = moon;
+            } else {
+                html.classList.add("dark");
+                themeBtn.innerHTML = sun;
+            }
+
+            themeBtn.addEventListener("click", () => {
+                if (localStorage.theme === "dark") {
+                    html.classList.add("dark");
+                    localStorage.theme = "light";
+                } else if (localStorage.theme === "light") {
+                    html.classList.remove("dark");
+                    localStorage.theme = "dark";
+                } else {
+                    html.classList.add("dark");
+                    localStorage.theme = "light";
+                }
+
+                changeIcon();
+
+                navLinksDivMobile.classList.add("hidden");
+                langDiv.classList.add("hidden");
+                document.getElementById('chevron-down').classList.replace('rotate-270', 'rotate-90')
+                document.getElementById('chevron-down').classList.remove('-translate-y-[2px]')
+            });
+            const barsBtn = document.getElementById("bars-btn");
+            const navLinksDivMobile = document.getElementById(
+                "nav-links-div-mobile"
+            );
+            barsBtn.addEventListener("click", () => {
+                navLinksDivMobile.classList.toggle("hidden");
+                langDiv.classList.add("hidden");
+                document.getElementById('chevron-down').classList.replace('rotate-270', 'rotate-90')
+                document.getElementById('chevron-down').classList.remove('-translate-y-[2px]')
+            });
+            navLinksDivMobile.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", () => {
+                    navLinksDivMobile.classList.add("hidden");
+                });
+            });
+
+
+
+
+
+                // toggle featured/more projects
+            let filterProjectsBtn = document.getElementById('filter-projects-btn')
+            const hiddenProjects = document.querySelectorAll('.hidden-projects')
+
+            filterProjectsBtn.addEventListener('click', ()=>{
+                hiddenProjects.forEach((project)=>{
+                    project.classList.toggle('hidden')
+                })
+                if(filterProjectsBtn.textContent.trim() == 'More Projects'){
+                    filterProjectsBtn.textContent = 'Featured Projects'
+                }else{
+                    filterProjectsBtn.textContent = 'More Projects'
+                }
+
+
+            })
+
+            // increase numbers by 80ms
+
+            let xpDiv = document.getElementById('xp-div')
+            let xpDivParent = xpDiv.parentElement
+            function increaseXp(){
+                setTimeout(() => {
+                    xpDiv.innerHTML = '1+'
+                }, 80);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '2+'
+                }, 160);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '3+'
+                }, 240);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '2+'
+                }, 320);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '3+'
+                }, 400);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '4+'
+                }, 480);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '2+'
+                }, 560);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '3+'
+                }, 640);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '4+'
+                }, 720);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '1+'
+                }, 800);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '3+'
+                }, 880);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '2+'
+                }, 960);
+                setTimeout(() => {
+                    xpDiv.innerHTML = '1+'
+                }, 1000);
+
+            }
+            xpDivParent.addEventListener('mouseenter', ()=>{
+                increaseXp()
+            })
+
+            let projectsDiv = document.getElementById('projects-div')
+            let projectsDivParent = projectsDiv.parentElement
+            function increaseProjects (){
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '2+'
+                }, 80);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '4+'
+                }, 160);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '6+'
+                }, 240);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '8+'
+                }, 320);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '12+'
+                }, 400);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '14+'
+                }, 480);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '23+'
+                }, 560);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '25+'
+                }, 640);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '34+'
+                }, 720);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '39+'
+                }, 800);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '42+'
+                }, 880);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '48+'
+                }, 960);
+                setTimeout(() => {
+                    projectsDiv.innerHTML = '50+'
+                }, 1000);
+            }
+            projectsDivParent.addEventListener('mouseenter', ()=>{
+                increaseProjects()
+            })
+
+            let clientsDiv = document.getElementById('clients-div')
+            let clientsDivParent = clientsDiv.parentElement
+            function increaseClients (){
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '3+'
+                }, 80)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '6+'
+                }, 160)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '8+'
+                }, 240)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '9+'
+                }, 320)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '12+'
+                }, 400)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '16+'
+                }, 480)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '18+'
+                }, 560)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '21+'
+                }, 640)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '24+'
+                }, 720)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '25+'
+                }, 800)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '27+'
+                }, 880)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = '29+'
+                }, 960)
+                setTimeout(()=>{
+                    clientsDiv.innerHTML = 'X+'
+                }, 1000)
+            }
+            clientsDivParent.addEventListener('mouseenter', ()=>{
+                increaseClients()
+            })
+
+            let commitmentDiv = document.getElementById('commitment-div')
+            let commitmentDivParent = commitmentDiv.parentElement
+            function increaseCommitment(){
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '4%'
+                }, 80);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '7%'
+                }, 160);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '13%'
+                }, 240);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '28%'
+                }, 320);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '35%'
+                }, 400);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '39%'
+                }, 480);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '44%'
+                }, 560);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '51%'
+                }, 640);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '68%'
+                }, 720);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '72%'
+                }, 800);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '80%'
+                }, 880);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '97%'
+                }, 960);
+                setTimeout(() => {
+                    commitmentDiv.innerHTML = '100%'
+                }, 1000);
+            }
+            commitmentDivParent.addEventListener('mouseenter', ()=>{
+                increaseCommitment()
+            })
+
+            // html increase skill score
+            htmlDiv = document.getElementById('h')
+            htmlScore = document.getElementById('html-score')
+            function increaseHtml(){
+                htmlScore.classList.remove('hidden')
+                setTimeout(() => {
+                    htmlScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '59%'
+                }, 700);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '60%'
+                }, 800);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '71%'
+                }, 900);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '83%'
+                }, 1000);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '98%'
+                }, 1100);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '100%'
+                }, 1200);
+                setTimeout(() => {
+                    htmlScore.innerHTML = '100%'
+                }, 2200);
+                setTimeout(() => {
+                    htmlScore.classList.add('hidden')
+                }, 2200);
+
+            }
+            htmlDiv.addEventListener('mouseenter', ()=>{
+                increaseHtml()
+            })
+
+            // css increase skill score
+            let javaDiv = document.getElementById('n')
+            let javaScore = document.getElementById('java-score')
+            function increaseJava(){
+                javaScore.classList.remove('hidden')
+                setTimeout(() => {
+                    javaScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    javaScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    javaScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    javaScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    javaScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    javaScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    javaScore.innerHTML = '59%'
+                }, 700);
+                setTimeout(() => {
+                    javaScore.innerHTML = '60%'
+                }, 800);
+                setTimeout(() => {
+                    javaScore.innerHTML = '71%'
+                }, 900);
+                setTimeout(() => {
+                    javaScore.innerHTML = '83%'
+                }, 1000);
+                setTimeout(() => {
+                    javaScore.innerHTML = '98%'
+                }, 1100);
+                setTimeout(() => {
+                    javaScore.innerHTML = '100%'
+                }, 1200);
+                setTimeout(() => {
+                    javaScore.innerHTML = '100%'
+                }, 2200);
+                setTimeout(() => {
+                    javaScore.classList.add('hidden')
+                }, 2200);
+
+            }
+            javaDiv.addEventListener('mouseenter', ()=>{
+                increaseJava()
+            })
+
+            // js increase skill score
+            let jsDiv = document.getElementById('j')
+            let jsScore = document.getElementById('js-score')
+            function increaseJs(){
+                jsScore.classList.remove('hidden')
+                setTimeout(() => {
+                    jsScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    jsScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    jsScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    jsScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    jsScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    jsScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    jsScore.innerHTML = '52%'
+                }, 700);
+                setTimeout(() => {
+                    jsScore.innerHTML = '54%'
+                }, 800);
+                setTimeout(() => {
+                    jsScore.innerHTML = '61%'
+                }, 900);
+                setTimeout(() => {
+                    jsScore.innerHTML = '73%'
+                }, 1000);
+                setTimeout(() => {
+                    jsScore.innerHTML = '88%'
+                }, 1100);
+                setTimeout(() => {
+                    jsScore.innerHTML = '90%'
+                }, 1200);
+                setTimeout(() => {
+                    jsScore.innerHTML = '90%'
+                }, 2200);
+                setTimeout(() => {
+                    jsScore.classList.add('hidden')
+                }, 2300);
+
+            }
+            jsDiv.addEventListener('mouseenter', ()=>{
+                increaseJs()
+            })
+
+            // tailwind increase skill score
+            let tailwindDiv = document.getElementById('ta')
+            let tailwindScore= document.getElementById('tailwind-score')
+            function increaseTailwind(){
+                tailwindScore.classList.remove('hidden')
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '59%'
+                }, 700);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '60%'
+                }, 800);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '71%'
+                }, 900);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '83%'
+                }, 1000);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '98%'
+                }, 1100);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '100%'
+                }, 1200);
+                setTimeout(() => {
+                    tailwindScore.innerHTML = '100%'
+                }, 2200);
+                setTimeout(() => {
+                    tailwindScore.classList.add('hidden')
+                }, 2200);
+
+            }
+            tailwindDiv.addEventListener('mouseenter', ()=>{
+                increaseTailwind()
+            })
+
+            // icdl increase skill score
+            let icdlDiv = document.getElementById('r')
+            let icdlScore = document.getElementById('icdl-score')
+            function increaseIcdl(){
+                icdlScore.classList.remove('hidden')
+                setTimeout(() => {
+                    icdlScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '59%'
+                }, 700);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '60%'
+                }, 800);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '73%'
+                }, 900);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '84%'
+                }, 1000);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '93%'
+                }, 1100);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '100%'
+                }, 1200);
+                setTimeout(() => {
+                    icdlScore.innerHTML = '100%'
+                }, 2200);
+                setTimeout(() => {
+                    icdlScore.classList.add('hidden')
+                }, 2200);
+
+            }
+            icdlDiv.addEventListener('mouseenter', ()=>{
+                increaseIcdl()
+            })
+
+            // photoshop increase skill score
+            let photoDiv = document.getElementById('u')
+            let photoScore = document.getElementById('photo-score')
+            function increasePhoto(){
+                photoScore.classList.remove('hidden')
+                setTimeout(() => {
+                    photoScore.innerHTML = '2%'
+                }, 100);
+                setTimeout(() => {
+                    photoScore.innerHTML = '4%'
+                }, 200);
+                setTimeout(() => {
+                    photoScore.innerHTML = '13%'
+                }, 300);
+                setTimeout(() => {
+                    photoScore.innerHTML = '26%'
+                }, 400);
+                setTimeout(() => {
+                    photoScore.innerHTML = '37%'
+                }, 500);
+                setTimeout(() => {
+                    photoScore.innerHTML = '48%'
+                }, 600);
+                setTimeout(() => {
+                    photoScore.innerHTML = '59%'
+                }, 700);
+                setTimeout(() => {
+                    photoScore.innerHTML = '60%'
+                }, 800);
+                setTimeout(() => {
+                    photoScore.innerHTML = '71%'
+                }, 900);
+                setTimeout(() => {
+                    photoScore.innerHTML = '83%'
+                }, 1000);
+                setTimeout(() => {
+                    photoScore.innerHTML = '98%'
+                }, 1100);
+                setTimeout(() => {
+                    photoScore.innerHTML = '100%'
+                }, 1200);
+                setTimeout(() => {
+                    photoScore.innerHTML = '100%'
+                }, 2200);
+                setTimeout(() => {
+                    photoScore.classList.add('hidden')
+                }, 2200);
+
+            }
+            photoDiv.addEventListener('mouseenter', ()=>{
+                increasePhoto()
+            })
+
+
+
+            // toggle hidden education details
+            let filterEduBtn = document.getElementById('filter-education-btn')
+            let hiddenEdus = document.querySelectorAll('.hidden-edu')
+            filterEduBtn.addEventListener('click', ()=>{
+                hiddenEdus.forEach((eduDiv)=>{
+                    eduDiv.classList.toggle('hidden')
+                })
+                if(filterEduBtn.textContent.trim() == 'More Details'){
+                    filterEduBtn.textContent = 'Less Details'
+                }else{
+                    filterEduBtn.textContent = 'More Details'
+                }
+
+            })
+
+
+        </script>
+    </body>
+</html>

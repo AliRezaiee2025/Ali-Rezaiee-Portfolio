@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daily Checklist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>My Daily Checklist</h1>
+  </header>
+  <div class="container">
+    <div class="left-section">
+      <div class="date" id="current-date">Loading date...</div>
+      <div class="add-task">
+        <input type="text" id="task-input" placeholder="Add your work..." />
+        <button id="add-btn">+</button>
+      </div>
+      <div class="task-list" id="task-list"></div>
+    </div>
+    <div class="right-section">
+      <div class="time-box">
+        <h3>Time</h3>
+        <div id="clock">00:00:00</div>
+      </div>
+      <div class="warning" id="warning-box"></div>
+      <div class="note-section">
+        <h3>Note</h3>
+        <textarea placeholder="Write your note here..."></textarea>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+      <p>Designed By Ali Rezaiee | 2025</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
